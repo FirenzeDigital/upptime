@@ -6,14 +6,14 @@
     "slug": "firenze-digital-website",
     "status": "down",
     "uptime": "99.37%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.54%",
+    "uptimeDay": "90.15%",
+    "uptimeWeek": "98.59%",
+    "uptimeMonth": "99.68%",
+    "uptimeYear": "98.51%",
     "time": 1527,
     "timeDay": 289,
     "timeWeek": 1454,
-    "timeMonth": 1534,
+    "timeMonth": 1564,
     "timeYear": 1408,
     "dailyMinutesDown": {
       "2026-01-03": 47,
@@ -54,7 +54,8 @@
       "2026-10-04": 382,
       "2026-10-12": 362,
       "2026-11-24": 282,
-      "2026-11-23": 237
+      "2026-11-23": 237,
+      "2026-12-28": 142
     }
   },
   {
@@ -71,7 +72,7 @@
     "time": 745,
     "timeDay": 530,
     "timeWeek": 520,
-    "timeMonth": 745,
+    "timeMonth": 746,
     "timeYear": 759,
     "dailyMinutesDown": {
       "2026-09-15": 868,
